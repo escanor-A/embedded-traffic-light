@@ -1,0 +1,452 @@
+{
+  "version": 1,
+  "author": "Anonymous maker",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 0.6,
+      "left": -0.6,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r2",
+      "top": -63.25,
+      "left": 451.2,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r3",
+      "top": 3.95,
+      "left": 480,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r5",
+      "top": -111.25,
+      "left": 432,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": -166.8,
+      "left": 464.6,
+      "attrs": {
+        "color": "green"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led2",
+      "top": -118.8,
+      "left": 483.8,
+      "attrs": {
+        "color": "yellow"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led3",
+      "top": -61.2,
+      "left": 503,
+      "attrs": {
+        "color": "red"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": -120,
+      "left": 37.85,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r4",
+      "top": -120,
+      "left": 133.85,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r6",
+      "top": -120,
+      "left": 153.05,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r7",
+      "top": -120,
+      "left": 181.85,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r8",
+      "top": -120,
+      "left": 114.65,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r9",
+      "top": -120,
+      "left": 66.65,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-7segment",
+      "id": "sevseg1",
+      "top": -283.02,
+      "left": 91.48,
+      "attrs": {
+        "common": "cathode"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r10",
+      "top": -120,
+      "left": 18.65,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "bz1",
+      "top": -112.8,
+      "left": -65.4,
+      "attrs": {
+        "volume": "0.1"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": 150,
+      "left": -80,
+      "attrs": {
+        "color": "green",
+        "bounce": "0"
+      }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "pot1",
+      "top": 150,
+      "left": 40,
+      "attrs": {
+        "value": "0"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "r3:2",
+      "led3:A",
+      "green",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "r3:1",
+      "uno:2",
+      "limegreen",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "led3:C",
+      "uno:GND.1",
+      "limegreen",
+      [
+        "v115.2",
+        "h-403.1"
+      ]
+    ],
+    [
+      "r2:2",
+      "led2:A",
+      "green",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "r5:2",
+      "led1:A",
+      "green",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "uno:3",
+      "r2:1",
+      "limegreen",
+      [
+        "v-38.4",
+        "h224.8"
+      ]
+    ],
+    [
+      "uno:4",
+      "r5:1",
+      "limegreen",
+      [
+        "v-9.6",
+        "h3.9",
+        "v-67.2",
+        "h201.6"
+      ]
+    ],
+    [
+      "led2:C",
+      "uno:GND.1",
+      "limegreen",
+      [
+        "v153.6",
+        "h-383.9"
+      ]
+    ],
+    [
+      "led1:C",
+      "uno:GND.1",
+      "limegreen",
+      [
+        "v240",
+        "h-345.5"
+      ]
+    ],
+    [
+      "uno:5",
+      "r7:2",
+      "limegreen",
+      [
+        "h-5.8",
+        "v-94.8"
+      ]
+    ],
+    [
+      "r7:1",
+      "sevseg1:A",
+      "limegreen",
+      [
+        "h28.8",
+        "v-163.2",
+        "h-96"
+      ]
+    ],
+    [
+      "uno:6",
+      "r6:2",
+      "limegreen",
+      [
+        "h-5.9",
+        "v-96",
+        "h-9.6"
+      ]
+    ],
+    [
+      "r6:1",
+      "sevseg1:B",
+      "limegreen",
+      [
+        "v-9.6",
+        "h28.8",
+        "v-144",
+        "h-67.2",
+        "v18.36"
+      ]
+    ],
+    [
+      "uno:7",
+      "r4:2",
+      "limegreen",
+      [
+        "h-6",
+        "v-86.4",
+        "h-19.2"
+      ]
+    ],
+    [
+      "r4:1",
+      "sevseg1:C",
+      "limegreen",
+      [
+        "v-19.2",
+        "h28.8",
+        "v-48"
+      ]
+    ],
+    [
+      "uno:8",
+      "r8:2",
+      "limegreen",
+      [
+        "v-76.8",
+        "h-47.6"
+      ]
+    ],
+    [
+      "r8:1",
+      "sevseg1:D",
+      "limegreen",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "uno:9",
+      "r9:2",
+      "limegreen",
+      [
+        "v-67.2",
+        "h-66.4"
+      ]
+    ],
+    [
+      "r9:1",
+      "sevseg1:E",
+      "limegreen",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "uno:10",
+      "r1:2",
+      "limegreen",
+      [
+        "v-57.6",
+        "h-85.7"
+      ]
+    ],
+    [
+      "r1:1",
+      "sevseg1:F",
+      "limegreen",
+      [
+        "v-38.4",
+        "h105.6",
+        "v-134.4",
+        "h-67.2"
+      ]
+    ],
+    [
+      "uno:11",
+      "r10:2",
+      "limegreen",
+      [
+        "v-48",
+        "h-95.4"
+      ]
+    ],
+    [
+      "r10:1",
+      "sevseg1:G",
+      "limegreen",
+      [
+        "v-28.8",
+        "v-106.44"
+      ]
+    ],
+    [
+      "uno:GND.1",
+      "sevseg1:COM.1",
+      "black",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "uno:GND.1",
+      "sevseg1:COM.2",
+      "black",
+      [
+        "v28.8",
+        "h153.9",
+        "v-374.4",
+        "h-153.6"
+      ]
+    ],
+    [
+      "uno:12",
+      "bz1:2",
+      "limegreen",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "uno:GND.1",
+      "bz1:1",
+      "black",
+      [
+        "h0.3",
+        "v-19.2",
+        "h-153.6"
+      ]
+    ],
+    [
+      "btn1:1.l",
+      "uno:A0",
+      "green"
+    ],
+    [
+      "btn1:2.l",
+      "uno:GND.1",
+      "black"
+    ],
+    [
+      "pot1:VCC",
+      "uno:5V",
+      "red"
+    ],
+    [
+      "pot1:GND",
+      "uno:GND.2",
+      "black"
+    ],
+    [
+      "pot1:SIG",
+      "uno:A1",
+      "green"
+    ]
+  ],
+  "dependencies": {}
+}
